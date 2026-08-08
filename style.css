@@ -1,0 +1,21 @@
+body{
+    text-align: center;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    margin-top: 10%;
+}
+.box{
+    width: 40%;
+    height: 200px;
+    border: 2px solid black;
+    border-radius: 15px;
+    background-color: gray;
+    margin: auto;
+    margin-top: 20px;
+}
+
+button{
+    width: 100px;
+    height: 30px;
+    background-color: gray;
+    cursor: pointer;
+}
